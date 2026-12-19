@@ -14,13 +14,10 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>5.11.4</junit.version>
         <selenium.version>4.27.0</selenium.version>
-        <!-- Test gắn @Tag("selenium") sẽ KHÔNG chạy khi `mvn test` (kể cả trên CI).
-             Muốn chạy tất cả: mvn test -Dtest.exclude=none -->
         <test.exclude>selenium</test.exclude>
     </properties>
 
     <dependencies>
-        <!-- JUnit 5 (gồm cả @ParameterizedTest) -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
@@ -28,7 +25,6 @@
             <scope>test</scope>
         </dependency>
 
-        <!-- Selenium WebDriver (Selenium Manager tự tải ChromeDriver) -->
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
